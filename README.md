@@ -4,15 +4,16 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 
 <!-- xomdata:stats:start -->
 
-**83** problems solved on [Xom Data](https://xomdata.com/practice).
+**84** problems solved on [Xom Data](https://xomdata.com/practice).
 
 | Topic | &nbsp;&nbsp;&nbsp;Easy&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;Medium&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;Hard&nbsp;&nbsp;&nbsp; | Nightmare | &nbsp;&nbsp;Total&nbsp;&nbsp; |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Python | 11 | 5 | 0 | 0 | 16 |
-| SQL | 9 | 19 | 19 | 20 | 67 |
+| SQL | 9 | 20 | 19 | 20 | 68 |
 
 **Recently solved**
 
+- [medium-topn-006](https://xomdata.com/practice/medium-topn-006) · Medium · 2026-12-18
 - [hard-rfm-002](https://xomdata.com/practice/hard-rfm-002) · Hard · 2026-11-24
 - [expert-final-cohort-002](https://xomdata.com/practice/expert-final-cohort-002) · Nightmare · 2026-11-24
 - [nightmare-median-freq-001](https://xomdata.com/practice/nightmare-median-freq-001) · Nightmare · 2026-11-19
@@ -22,9 +23,8 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 - [medium-rank-001](https://xomdata.com/practice/medium-rank-001) · Medium · 2026-09-11
 - [nightmare-statemachine-001](https://xomdata.com/practice/nightmare-statemachine-001) · Nightmare · 2026-09-08
 - [py-initials](https://xomdata.com/practice/py-initials) · Easy · 2026-09-07
-- [py-vowels](https://xomdata.com/practice/py-vowels) · Easy · 2026-09-06
 
-_Synced 83 solutions · last update 2026-11-24_
+_Synced 84 solutions · last update 2026-12-18_
 
 <!-- xomdata:stats:end -->
 
